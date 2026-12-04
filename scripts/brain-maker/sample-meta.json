@@ -1,0 +1,44 @@
+{
+  "username": "your_handle",
+  "basis": "直近の投稿100件（2026/11/02–12/04）から集計",
+  "basis2": "オリジナルと引用のみ（リプライ・リポストは除く）",
+  "total": 100,
+  "themes": [
+    {
+      "label": "算",
+      "name": "アルゴリズム",
+      "count": 28,
+      "color": "#E8A0BF"
+    },
+    {
+      "label": "日",
+      "name": "日常",
+      "count": 21,
+      "color": "#F5C4A8"
+    },
+    {
+      "label": "機",
+      "name": "機能",
+      "count": 18,
+      "color": "#A8C5E8"
+    },
+    {
+      "label": "守",
+      "name": "安全",
+      "count": 12,
+      "color": "#B8D4A8"
+    },
+    {
+      "label": "AI",
+      "name": "AI",
+      "count": 11,
+      "color": "#D4B8E8"
+    },
+    {
+      "label": "収",
+      "name": "収益",
+      "count": 10,
+      "color": "#F0C878"
+    }
+  ]
+}
