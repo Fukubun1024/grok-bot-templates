@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+*.png
+!scripts/**/sample*
+avatar_cache/
+raw/
+out/
