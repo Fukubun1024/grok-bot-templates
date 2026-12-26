@@ -23,13 +23,13 @@ X の運用、分析、ファクトチェック、画像や動画の制作を助
 1. 使いたいテンプレートのフォルダを開く。
 2. Grok Bot にスキルとして取り込む場合は、`SKILL.md` をそのボットのスキルに、`getting-started.md` がある場合は初回の会話（オンボーディング）に使う。
 3. スキルだけを読む場合も、`SKILL.md` が手順の本体です。
-4. 画像まわりの再利用コードは `scripts/` にあります。実行方法は `scripts/README.md` を参照してください。
+4. 画像や動画まわりの再利用コードは `scripts/` にあります。操作ガイドや年間カード系のテンプレートには、同じスクリプトを各フォルダの `scripts/` にも置いてあります。実行方法は `scripts/README.md` を参照してください。
 
 X の読み取りは、Grok Bot に用意されている公開データ向けのツールを使う前提です。x.com のスクレイピングや、API キー・パスワードの要求はスキル側で禁止しています。
 
 ### テンプレート一覧
 
-以下はクリエイター向けのボットスキルです（28件）。各行は日本語名、英語名、一言説明です。
+以下はクリエイター向けのボットスキルです（45件）。各行は日本語名、英語名、一言説明です。
 
 | フォルダ | 日本語名 / English name | 説明 |
 | --- | --- | --- |
@@ -61,6 +61,23 @@ X の読み取りは、Grok Bot に用意されている公開データ向けの
 | [templates/x-suspension-wave-alert](templates/x-suspension-wave-alert) | 凍結・ロック急増アラート / Suspension Wave Alert | 凍結やロックの言及の急増を集計し、普段より増えたときに知らせる |
 | [templates/x-topic-buzz-finder](templates/x-topic-buzz-finder) | 今なにが伸びてる？ / Topic Buzz Finder | 指定トピックで最近伸びている投稿や、関連トレンドを調べる |
 | [templates/x-yearly-growth-check](templates/x-yearly-growth-check) | 1年でどれだけ伸びた？ / Yearly Growth Check | 選んだ1か月を1年前の同じ月と比べ、伸びと運用の変化をまとめる |
+| [templates/asmr-video-maker](templates/asmr-video-maker) | バズASMR動画メーカー / Viral ASMR Video Maker | SNS向けの短いASMR動画を、素材の近接音だけで作る |
+| [templates/grok-bot-template-maker](templates/grok-bot-template-maker) | テンプレートメーカー / Grok Bot Template Maker | アイデアから専用ボットを作り、そのボット自身に共有テンプレートを発行させる |
+| [templates/pause-to-vanish-illusion-video](templates/pause-to-vanish-illusion-video) | 一時停止で消える錯視動画メーカー / Pause-to-Vanish Illusion Video | 再生中は見え、一時停止すると背景に消える錯視動画を作る |
+| [templates/photorealistic-video-maker](templates/photorealistic-video-maker) | 実写級リアル動画メーカー / Photorealistic Live-Action Video Maker | 実写と見間違うようなリアルな動画を、検品しながら作る |
+| [templates/screenshot-operation-guide](templates/screenshot-operation-guide) | スクショに操作ガイドを付ける / Screenshot Operation Guide | スクショや画面録画から、番号・枠・矢印つきの操作ガイド画像を作る |
+| [templates/video-operation-guide](templates/video-operation-guide) | 動画に操作ガイドを付ける / Video Operation Guide | 画面録画に番号・強調・早送りなどを付けた解説動画を作る |
+| [templates/x-2026-kanji-of-the-year](templates/x-2026-kanji-of-the-year) | X今年の漢字メーカー / 2026 X Kanji of the Year | 2026年の公開ポストから、今年の漢字と次点3つをカード画像にする |
+| [templates/x-2026-top-posts-ranking](templates/x-2026-top-posts-ranking) | 2026年の伸びたポストランキング / 2026 X Top Posts Ranking | 2026年に伸びたポストを、9:16のランキング画像にする |
+| [templates/x-2026-year-in-review](templates/x-2026-year-in-review) | 2026年のX振り返りメーカー / 2026 X Year in Review | 2026年の投稿を集計し、グラフ付きの振り返りレポートにする |
+| [templates/x-2027-omikuji](templates/x-2027-omikuji) | 2027年 Xおみくじメーカー / 2027 X Omikuji Fortune Maker | 2026年の投稿傾向から、2027年のおみくじ画像を作る |
+| [templates/x-article-writer](templates/x-article-writer) | X記事ライター / X Article Writer | 本人の文体で、X記事の構成・本文・ヘッダー画像の下書きを用意する |
+| [templates/x-post-brainstormer](templates/x-post-brainstormer) | X投稿 壁打ちパートナー / X Post Brainstormer | 対話しながら、投稿のネタ・切り口・下書きを一緒に考える |
+| [templates/x-profile-audit-bio-rewriter](templates/x-profile-audit-bio-rewriter) | Xプロフィール診断＆Bio添削メーカー / X Profile Audit & Bio Rewriter | プロフィールと実際の投稿の一致を診断し、Bioの書き換え案を出す |
+| [templates/x-qa-assistant](templates/x-qa-assistant) | Xなんでも質問ボット / X Help & Q&A Assistant | Xの使い方や仕様の質問に、公式情報を確認して答える |
+| [templates/x-revenue-claim-check](templates/x-revenue-claim-check) | ウソっこ収益見破り / X Revenue Claim Check | 公開された収益の主張が、公開データと見合うかを確かめる |
+| [templates/x-revenue-log-writer](templates/x-revenue-log-writer) | X収益ログ＆記事メーカー / X Revenue Log & Article Maker | 収益を記録・分析し、記事の下書きまで作る |
+| [templates/x-top-earner-strategy](templates/x-top-earner-strategy) | X収益が多い人の運用調査 / X Top Earner Strategy Check | 収益を公開している人の運用を、公開データで調べる |
 
 記事制作用の内部スキルは次の4件です。Xアルゴリズムなどの技術記事を、執筆・二重のファクトチェック・画像まで回すための手順です。
 
@@ -99,13 +116,13 @@ This is an unofficial, fan-made / educational release. It is not an official tem
 1. Open the template folder you want.
 2. To import it into Grok Bot, use `SKILL.md` as the bot skill and, when present, `getting-started.md` as the first-conversation (onboarding) skill.
 3. To read the process on its own, start with `SKILL.md`.
-4. Reusable drawing code lives under `scripts/`. See `scripts/README.md`.
+4. Reusable drawing and media code lives under `scripts/`. The operation-guide and yearly-card templates also keep the same scripts in each folder's `scripts/` directory. See `scripts/README.md`.
 
 The skills assume Grok Bot's built-in public X tools. They forbid scraping x.com and asking the user for API keys or passwords.
 
 ### Templates
 
-The table in the Japanese section lists all 28 creator-facing bots and the 4 article-pipeline skills, with Japanese and English names and a one-line description.
+The table in the Japanese section lists all 45 creator-facing bots and the 4 article-pipeline skills, with Japanese and English names and a one-line description.
 
 ### Disclaimer
 

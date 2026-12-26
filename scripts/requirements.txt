@@ -1,3 +1,5 @@
 Pillow
 numpy
 scipy
+playwright
+edge-tts
